@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_gravity="center"
+    android:gravity="center"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FORMULARIO"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="#800020" />
+
+    <EditText
+        android:id="@+id/edtName"
+
+        android:layout_width="190dp"
+        android:layout_height="wrap_content"
+        android:hint="Name"
+
+        />
+
+    <EditText
+        android:id="@+id/edtEdad"
+        android:layout_width="190dp"
+        android:layout_height="wrap_content"
+        android:hint="Edad"
+        android:inputType="number"
+        />
+
+    <Spinner
+        android:id="@+id/spncategori"
+        android:layout_width="190dp"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/btnEnvio"
+        android:layout_width="140dp"
+        android:layout_height="wrap_content"
+        android:text="Envio"
+        android:textColor="@color/black"
+        android:backgroundTint="#800020"/>
+
+
+</LinearLayout>
+
